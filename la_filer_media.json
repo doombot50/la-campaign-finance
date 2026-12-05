@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-04",
+"generated": "2026-12-05",
 "data_through": "2026-12-02",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2026-12-04", "since": "2026-11-21", "days": 14, "repSince": "2026", "repThrough": "2026-12-02", "agFrom": 2023},
+"fcc": {"scraped": "2026-12-05", "since": "2026-11-22", "days": 14, "repSince": "2026", "repThrough": "2026-12-02", "agFrom": 2023},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -1853,7 +1853,7 @@
 "6599": {"n":"MICHAEL HAIK","tv":0,"ra":1200,"nts":0,"nrs":1,"y0":"2025","y1":"2026","top":["KQKI"]},
 "660": {"n":"George Armbruster","tv":300,"ra":1900,"nts":1,"nrs":1,"y0":"2003","y1":"2003","top":["KLAF-LD"]},
 "6600": {"n":"Michelle M. Woodfork","tv":96969,"ra":57087,"nts":4,"nrs":4,"y0":"2025","y1":"2025","top":["WDSU","WWL-TV","WVUE"]},
-"6620": {"n":"James Kevin Veillon","tv":0,"ra":60,"nts":0,"nrs":1,"y0":"2026","y1":"2026","top":["KVPI"]},
+"6620": {"n":"James Kevin Veillon","tv":0,"ra":560,"nts":0,"nrs":1,"y0":"2026","y1":"2026","top":["KVPI"]},
 "6646": {"n":"Joseph R. McMahon III","tv":40608,"ra":0,"nts":3,"nrs":0,"y0":"2026","y1":"2026","top":["WWL-TV","WDSU","WGNO"],"pf":{"docs":38,"recent":0,"latest":"2026-11-13","st":8,"live":0}},
 "6669": {"n":"Frank Robert Janusa","tv":0,"ra":1310,"nts":0,"nrs":1,"y0":"2025","y1":"2025","top":["WBOK"]},
 "6677": {"n":"Calvin F. Duncan","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -1986,6 +1986,7 @@
 "801": {"n":"Steven G. (Buzz) Durio","tv":73944,"ra":32335,"nts":4,"nrs":4,"y0":"2004","y1":"2010","top":["KATC","KLFY","WBRZ"]},
 "8012": {"n":"Chris Lewis","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":9,"recent":0,"latest":"2026-11-13","st":5,"live":0}},
 "8036": {"n":"Tucker Sharer","tv":0,"ra":0,"nts":0,"nrs":0},
+"8043": {"n":"TRENEISHA JACKSON HILL","tv":0,"ra":0,"nts":0,"nrs":0},
 "8049": {"n":"Robert Ainsworth","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":4,"recent":0,"latest":"2026-09-23","st":4,"live":0}},
 "805": {"n":"Kay Kellogg Katz","tv":43690,"ra":0,"nts":3,"nrs":0,"y0":"2007","y1":"2007","top":["KNOE","KTVE","KARD"]},
 "8053": {"n":"C Bryan Racer","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":12,"recent":0,"latest":"2026-11-11","st":1,"live":0}},
@@ -2069,7 +2070,7 @@
 "990": {"n":"Michael T. Gray","tv":85972,"ra":0,"nts":6,"nrs":0,"y0":"2006","y1":"2006","top":["WDSU","WWL-TV","WGNO"]},
 "991": {"n":"Arthur A. Morrell","tv":0,"ra":728,"nts":0,"nrs":2,"y0":"2023","y1":"2023","top":["KMEZ","KNEK"]},
 "992": {"n":"LA Conservative Majority PAC (formerly LA Committee for a Republican Majority)","tv":36310,"ra":213724,"nts":4,"nrs":26,"y0":"2007","y1":"2023","top":["KATC","KALB","KPLC"]},
-"993": {"n":"Republican Party of Louisiana","tv":1223492,"ra":55519,"nts":26,"nrs":27,"y0":"2007","y1":"2024","top":["WAFB","WBRZ","WWL-TV"]},
+"993": {"n":"Republican Party of Louisiana","tv":1223492,"ra":55519,"nts":26,"nrs":27,"y0":"2007","y1":"2024","top":["WAFB","WBRZ","WWL-TV"],"pf":{"docs":1,"recent":1,"latest":"2026-12-04","st":1,"live":1}},
 "994": {"n":"Once In A Lifetime PAC","tv":0,"ra":0,"nts":0,"nrs":0},
 "997": {"n":"James J (Jim) Donelon","tv":1087341,"ra":2244,"nts":22,"nrs":1,"y0":"2015","y1":"2019","top":["WAFB","WVUE","KLFY"]}
 }}
