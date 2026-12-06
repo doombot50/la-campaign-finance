@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-05",
-"data_through": "2026-12-02",
+"generated": "2026-12-06",
+"data_through": "2026-12-04",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2026-12-05", "since": "2026-11-22", "days": 14, "repSince": "2026", "repThrough": "2026-12-02", "agFrom": 2023},
+"fcc": {"scraped": "2026-12-06", "since": "2026-11-23", "days": 14, "repSince": "2026", "repThrough": "2026-12-04", "agFrom": 2023},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -2070,7 +2070,7 @@
 "990": {"n":"Michael T. Gray","tv":85972,"ra":0,"nts":6,"nrs":0,"y0":"2006","y1":"2006","top":["WDSU","WWL-TV","WGNO"]},
 "991": {"n":"Arthur A. Morrell","tv":0,"ra":728,"nts":0,"nrs":2,"y0":"2023","y1":"2023","top":["KMEZ","KNEK"]},
 "992": {"n":"LA Conservative Majority PAC (formerly LA Committee for a Republican Majority)","tv":36310,"ra":213724,"nts":4,"nrs":26,"y0":"2007","y1":"2023","top":["KATC","KALB","KPLC"]},
-"993": {"n":"Republican Party of Louisiana","tv":1223492,"ra":55519,"nts":26,"nrs":27,"y0":"2007","y1":"2024","top":["WAFB","WBRZ","WWL-TV"],"pf":{"docs":1,"recent":1,"latest":"2026-12-04","st":1,"live":1}},
+"993": {"n":"Republican Party of Louisiana","tv":1223492,"ra":55519,"nts":26,"nrs":27,"y0":"2007","y1":"2024","top":["WAFB","WBRZ","WWL-TV"],"pf":{"docs":2,"recent":2,"latest":"2026-12-05","st":1,"live":1}},
 "994": {"n":"Once In A Lifetime PAC","tv":0,"ra":0,"nts":0,"nrs":0},
 "997": {"n":"James J (Jim) Donelon","tv":1087341,"ra":2244,"nts":22,"nrs":1,"y0":"2015","y1":"2019","top":["WAFB","WVUE","KLFY"]}
 }}
