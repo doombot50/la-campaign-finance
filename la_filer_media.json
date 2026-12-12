@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-10",
-"data_through": "2026-12-07",
+"generated": "2026-12-11",
+"data_through": "2026-12-09",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2026-12-10", "since": "2026-11-27", "days": 14, "repSince": "2026", "repThrough": "2026-12-07", "agFrom": 2023},
+"fcc": {"scraped": "2026-12-11", "since": "2026-11-28", "days": 14, "repSince": "2026", "repThrough": "2026-12-09", "agFrom": 2023},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -1953,7 +1953,7 @@
 "7599": {"n":"Alvin Ray Oliver","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":4,"recent":0,"latest":"2026-10-16","st":2,"live":0}},
 "7600": {"n":"Chaunta Leterese Mero","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":5,"recent":0,"latest":"2026-11-03","st":2,"live":0}},
 "7601": {"n":"Elizabeth Williams","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":6,"recent":0,"latest":"2026-11-17","st":1,"live":0}},
-"7602": {"n":"Robert P Hodges","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":19,"recent":6,"latest":"2026-12-07","st":4,"live":3}},
+"7602": {"n":"Robert P Hodges","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":20,"recent":7,"latest":"2026-12-10","st":5,"live":4}},
 "7603": {"n":"Amanda Trosclair","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":4,"recent":2,"latest":"2026-12-02","st":1,"live":1}},
 "7604": {"n":"Heather Savage Courtney","tv":0,"ra":0,"nts":0,"nrs":0},
 "7607": {"n":"Protect St. Tammany's Future","tv":34100,"ra":0,"nts":3,"nrs":0,"y0":"2026","y1":"2026","top":["WVUE","WDSU","WWL-TV"]},
