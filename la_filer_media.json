@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-12",
+"generated": "2026-12-13",
 "data_through": "2026-12-10",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2026-12-12", "since": "2026-11-29", "days": 14, "repSince": "2026", "repThrough": "2026-12-10", "agFrom": 2023},
+"fcc": {"scraped": "2026-12-13", "since": "2026-11-30", "days": 14, "repSince": "2026", "repThrough": "2026-12-10", "agFrom": 2023},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -117,7 +117,7 @@
 "1274": {"n":"Nancy A. Miller","tv":0,"ra":0,"nts":0,"nrs":0},
 "1284": {"n":"Clayton Davis","tv":229627,"ra":9195,"nts":6,"nrs":4,"y0":"2022","y1":"2024","top":["KPLC","KALB","KVHP"]},
 "1285": {"n":"Raymond S. Steib","tv":34578,"ra":0,"nts":4,"nrs":0,"y0":"2010","y1":"2010","top":["WWL-TV","WVUE","WDSU"]},
-"1287": {"n":"Hillar Moore","tv":266258,"ra":30142,"nts":5,"nrs":3,"y0":"2012","y1":"2026","top":["WAFB","WBRZ","WGMB"],"pf":{"docs":67,"recent":2,"latest":"2026-12-03","st":11,"live":1}},
+"1287": {"n":"Hillar Moore","tv":266258,"ra":30142,"nts":5,"nrs":3,"y0":"2012","y1":"2026","top":["WAFB","WBRZ","WGMB"],"pf":{"docs":69,"recent":4,"latest":"2026-12-12","st":11,"live":2}},
 "1289": {"n":"Patrick Page Cortez","tv":0,"ra":0,"nts":0,"nrs":0},
 "1291": {"n":"Charlie Caldwell, Jr.","tv":0,"ra":1000,"nts":0,"nrs":1,"y0":"2014","y1":"2014","top":["KSYB"]},
 "1294": {"n":"Leon A. Cannizzaro, Jr.","tv":0,"ra":0,"nts":0,"nrs":0},
