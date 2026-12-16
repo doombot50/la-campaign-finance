@@ -47,6 +47,7 @@ python3 test_static_parity.py        # gate: static artifacts == live API (runs 
 node test_static_client_parity.mjs   # gate: shipped static_api.js == live API end-to-end
 python3 build_pages_site.py          # assemble _site/ for GitHub Pages (completeness gate, shards, data/version.json)
 python3 build_p2p_export.py          # flat donations CSV for the la-pay-to-play repo (nightly → cf_donations.csv.gz on the data-cache release)
+python3 build_big_checks.py          # newest $5K+ contributions → small plain big-checks.json for the phone widget (build_pages_site.py writes it to data/ on every deploy)
 python3 fetch_cache_assets.py        # pull .la_cache/ snapshots from the data-cache release (Render build, Pages deploy, local warm start)
 python3 fetch_historical_data.py     # seed .la_cache/ with 4-year historical bundles (one-time setup)
 python3 build_pwa_icons.py           # regenerate committed PWA icons (only if the design changes)

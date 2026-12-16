@@ -34,6 +34,8 @@ import shutil
 import sys
 from datetime import date
 
+import build_big_checks
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(BASE, '.la_cache')
 SITE = os.path.join(BASE, '_site')
@@ -256,6 +258,15 @@ def main():
         print(f'  exploded {ACTIVITY_SRC} into {len(activity):,} per-filer activity files')
     else:
         print(f'  note: {ACTIVITY_SRC} absent — full-activity tabs fall back to loaded cycles on Pages')
+
+    # ── newest large contributions as small plain JSON (phone widget) ─────────
+    # Non-fatal: nothing on the site reads it, so it must never block a deploy.
+    try:
+        big = build_big_checks.write(CACHE, os.path.join(data_dir, 'big-checks.json'))
+        n += 1
+        print(f"  big-checks.json: {len(big['checks'])} checks through {big['through']}")
+    except Exception as e:
+        print(f'  note: big-checks.json not written ({e})')
 
     # ── data version: the cache key the static layer + service worker use ────
     version = data_version(glob.glob(os.path.join(CACHE, '*.json.gz')) +
