@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-19",
+"generated": "2026-12-20",
 "data_through": "2026-12-14",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2026-12-19", "since": "2026-12-06", "days": 14, "repSince": "2026", "repThrough": "2026-12-14", "agFrom": 2023},
+"fcc": {"scraped": "2026-12-20", "since": "2026-12-07", "days": 14, "repSince": "2026", "repThrough": "2026-12-14", "agFrom": 2023},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -258,7 +258,7 @@
 "1621": {"n":"Willy J. Martin","tv":0,"ra":2000,"nts":0,"nrs":1,"y0":"2012","y1":"2024","top":["KBZE"]},
 "1622": {"n":"Albert Franklin","tv":12359,"ra":5714,"nts":1,"nrs":2,"y0":"2011","y1":"2016","top":["KPLC"]},
 "1624": {"n":"Elcie J. Guillory","tv":100,"ra":0,"nts":1,"nrs":0,"y0":"2011","y1":"2011","top":["KPLC"]},
-"1625": {"n":"Jeff Landry","tv":1511853,"ra":390538,"nts":25,"nrs":47,"y0":"2015","y1":"2023","top":["WWL-TV","WAFB","WBRZ"],"pf":{"docs":2,"recent":2,"latest":"2026-12-16","st":1,"live":1}},
+"1625": {"n":"Jeff Landry","tv":1511853,"ra":390538,"nts":25,"nrs":47,"y0":"2015","y1":"2023","top":["WWL-TV","WAFB","WBRZ"],"pf":{"docs":4,"recent":4,"latest":"2026-12-18","st":2,"live":2}},
 "1626": {"n":"Toni Higginbotham","tv":29101,"ra":0,"nts":2,"nrs":0,"y0":"2012","y1":"2012","top":["WAFB","WBRZ"]},
 "1629": {"n":"Gillis J. Pinac","tv":0,"ra":300,"nts":0,"nrs":1,"y0":"2011","y1":"2011","top":["KSIG"]},
 "1630": {"n":"Louis Ackal","tv":6470,"ra":2650,"nts":2,"nrs":1,"y0":"2011","y1":"2015","top":["KATC","KLFY"]},
@@ -1967,7 +1967,7 @@
 "7687": {"n":"Michael Vincent","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":15,"recent":0,"latest":"2026-11-10","st":4,"live":0}},
 "7688": {"n":"Rachel Wiggins Bays","tv":0,"ra":0,"nts":0,"nrs":0},
 "770": {"n":"Ann D. Duplessis","tv":2622,"ra":0,"nts":2,"nrs":0,"y0":"2003","y1":"2003","top":["WUPL","WWL-TV"]},
-"7714": {"n":"Daniel Seuzeneau","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":44,"recent":7,"latest":"2026-12-11","st":5,"live":2}},
+"7714": {"n":"Daniel Seuzeneau","tv":62450,"ra":0,"nts":3,"nrs":0,"y0":"2026","y1":"2026","top":["WDSU","WWL-TV","WUPL"],"pf":{"docs":44,"recent":7,"latest":"2026-12-11","st":5,"live":2}},
 "7717": {"n":"L. Jason Cuccia","tv":4852,"ra":0,"nts":3,"nrs":0,"y0":"2026","y1":"2026","top":["WWL-TV","WGNO","WVUE"]},
 "7736": {"n":"Ludness G. Henry","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":4,"recent":0,"latest":"2026-10-08","st":1,"live":0}},
 "774": {"n":"Keith Rabalais","tv":0,"ra":0,"nts":0,"nrs":0},
