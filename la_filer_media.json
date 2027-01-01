@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-31",
+"generated": "2027-01-01",
 "data_through": "2026-12-25",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2026-12-31", "since": "2026-12-18", "days": 14, "repSince": "2026", "repThrough": "2026-12-25", "agFrom": 2023},
+"fcc": {"scraped": "2027-01-01", "since": "2026-12-19", "days": 14, "repSince": "2027", "repThrough": "2026-12-25", "agFrom": 2024},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -258,7 +258,7 @@
 "1621": {"n":"Willy J. Martin","tv":0,"ra":2000,"nts":0,"nrs":1,"y0":"2012","y1":"2024","top":["KBZE"]},
 "1622": {"n":"Albert Franklin","tv":12359,"ra":5714,"nts":1,"nrs":2,"y0":"2011","y1":"2016","top":["KPLC"]},
 "1624": {"n":"Elcie J. Guillory","tv":100,"ra":0,"nts":1,"nrs":0,"y0":"2011","y1":"2011","top":["KPLC"]},
-"1625": {"n":"Jeff Landry","tv":1511853,"ra":390538,"nts":25,"nrs":47,"y0":"2015","y1":"2023","top":["WWL-TV","WAFB","WBRZ"],"pf":{"docs":4,"recent":2,"latest":"2026-12-18","st":2,"live":1}},
+"1625": {"n":"Jeff Landry","tv":1511853,"ra":390538,"nts":25,"nrs":47,"y0":"2015","y1":"2023","top":["WWL-TV","WAFB","WBRZ"],"pf":{"docs":4,"recent":0,"latest":"2026-12-18","st":2,"live":0}},
 "1626": {"n":"Toni Higginbotham","tv":29101,"ra":0,"nts":2,"nrs":0,"y0":"2012","y1":"2012","top":["WAFB","WBRZ"]},
 "1629": {"n":"Gillis J. Pinac","tv":0,"ra":300,"nts":0,"nrs":1,"y0":"2011","y1":"2011","top":["KSIG"]},
 "1630": {"n":"Louis Ackal","tv":6470,"ra":2650,"nts":2,"nrs":1,"y0":"2011","y1":"2015","top":["KATC","KLFY"]},
@@ -1943,7 +1943,7 @@
 "7532": {"n":"Cameron M. Mary","tv":64462,"ra":2000,"nts":3,"nrs":1,"y0":"2026","y1":"2026","top":["WVUE","WDSU","WWL-TV"],"pf":{"docs":53,"recent":0,"latest":"2026-12-16","st":8,"live":0}},
 "7536": {"n":"Shawn P. Snow","tv":0,"ra":4400,"nts":0,"nrs":2,"y0":"2026","y1":"2026","top":["WGUO","KBZE"]},
 "754": {"n":"Lynn Jones","tv":300,"ra":1020,"nts":1,"nrs":1,"y0":"2003","y1":"2013","top":["KPLC"]},
-"7543": {"n":"Michael Smith","tv":0,"ra":0,"nts":0,"nrs":0},
+"7543": {"n":"Michael Smith","tv":0,"ra":0,"nts":0,"nrs":0,"pf":{"docs":31,"recent":0,"latest":"2026-12-14","st":3,"live":0}},
 "7544": {"n":"Cy J. D'Aquila Jr","tv":0,"ra":0,"nts":0,"nrs":0},
 "7553": {"n":"ALFRED GALINDO","tv":0,"ra":0,"nts":0,"nrs":0},
 "7557": {"n":"Adam Cossey","tv":32637,"ra":0,"nts":3,"nrs":0,"y0":"2026","y1":"2026","top":["KNOE","KTVE","KARD"],"pf":{"docs":53,"recent":0,"latest":"2026-11-11","st":5,"live":0}},
