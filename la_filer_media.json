@@ -1,8 +1,8 @@
 {
-"generated": "2027-01-01",
+"generated": "2027-01-02",
 "data_through": "2026-12-25",
 "site": "https://airwaves.charliestephens.xyz/committees.html",
-"fcc": {"scraped": "2027-01-01", "since": "2026-12-19", "days": 14, "repSince": "2027", "repThrough": "2026-12-25", "agFrom": 2024},
+"fcc": {"scraped": "2027-01-02", "since": "2026-12-20", "days": 14, "repSince": "2027", "repThrough": "2026-12-25", "agFrom": 2024},
 "filers": {
 "10": {"n":"Paul Bonin","tv":0,"ra":0,"nts":0,"nrs":0},
 "1001": {"n":"DeAnne Henke","tv":0,"ra":0,"nts":0,"nrs":0},
@@ -1471,7 +1471,7 @@
 "5162": {"n":"Jason Ural","tv":995,"ra":6290,"nts":4,"nrs":3,"y0":"2020","y1":"2020","top":["WDSU","WGNO","WVUE"]},
 "5164": {"n":"Brandon Noel","tv":1000,"ra":0,"nts":1,"nrs":0,"y0":"2020","y1":"2020","top":["WAFB"]},
 "5167": {"n":"Donald Foret","tv":76160,"ra":0,"nts":4,"nrs":0,"y0":"2020","y1":"2020","top":["WVUE","WWL-TV","WDSU"]},
-"5168": {"n":"Mennon Campbell","tv":12792,"ra":0,"nts":2,"nrs":0,"y0":"2026","y1":"2026","top":["KNOE","KTVE"],"pf":{"docs":13,"recent":0,"latest":"2026-11-11","st":3,"live":0}},
+"5168": {"n":"Mennon Campbell","tv":12792,"ra":0,"nts":2,"nrs":0,"y0":"2026","y1":"2026","top":["KNOE","KTVE"],"pf":{"docs":14,"recent":1,"latest":"2026-12-31","st":5,"live":2}},
 "5169": {"n":"Bruce Alsandor","tv":0,"ra":355,"nts":0,"nrs":1,"y0":"2020","y1":"2020","top":["KAJN"]},
 "5170": {"n":"Lakeisha Jefferson","tv":0,"ra":0,"nts":0,"nrs":0},
 "5172": {"n":"Jerod Abshire","tv":8840,"ra":0,"nts":1,"nrs":0,"y0":"2020","y1":"2020","top":["KPLC"]},
